@@ -143,6 +143,9 @@ instance.
 
 ## How the token is stored
 
+See the [privacy policy](PRIVACY.md) for how the extension handles GitHub data,
+browser storage, and network requests.
+
 The token is encrypted with AES-GCM before it touches disk, under a key that is
 generated non-extractable — the key's bytes cannot be read back out, so copying
 the browser profile or inspecting extension storage yields nothing usable. The
