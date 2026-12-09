@@ -56,7 +56,7 @@ of the markup. Close the window and the pull request is exactly as it was.
 
 ## Install
 
-Not in the Chrome Web Store yet, so installation is Load unpacked either way.
+Open [Markdown PR Diff in the Chrome Web Store](https://chromewebstore.google.com/detail/mlmfieehfgnnalkalmcfbkomfgfgjada) and select **Add to Chrome**.
 
 ### From a release
 
@@ -86,7 +86,7 @@ is what the build assembles; the root is source, and the manifest deliberately
 lives under `src/` so that pointing Chrome at the root fails plainly instead of
 half-loading something.
 
-### Either way
+### Notes for unpacked installs
 
 - Chrome will warn about extensions in developer mode on each startup. That is
   the price of an unpacked install, not a sign of a problem.
